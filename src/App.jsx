@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import React from 'react';
 
 const estacoesMock = [
   {
