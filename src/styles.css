@@ -1,0 +1,106 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.topo h1 {
+  margin: 0;
+  color: #0f766e;
+}
+
+.topo p {
+  margin-top: 0.5rem;
+}
+
+.filtro {
+  margin: 1.5rem 0;
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.filtro select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.resumo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.resumo-grid article {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 0.9rem;
+  border: 1px solid #e2e8f0;
+}
+
+.resumo-grid h2 {
+  margin: 0;
+}
+
+.estacoes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card-estacao {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card-estacao h3 {
+  margin-top: 0;
+}
+
+.card-estacao ul {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.card-estacao li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+  font-size: 0.92rem;
+}
+
+.status-disponível {
+  background: #dcfce7;
+}
+
+.status-em-uso {
+  background: #fee2e2;
+}
+
+.status-manutenção {
+  background: #fef9c3;
+}
